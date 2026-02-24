@@ -1,4 +1,4 @@
-# Scheduled GitHub Action
+# github actions schedule
 
 This repository demonstrates a **scheduled GitHub Actions workflow** that runs automatically based on time.
 
@@ -23,7 +23,7 @@ This repository demonstrates a **scheduled GitHub Actions workflow** that runs a
 
 
 ## Workflow Location
-.github/workflows/scheduled-workflow.yml
+.github/workflows/main.yml
 
 
 ## Why this repo?
